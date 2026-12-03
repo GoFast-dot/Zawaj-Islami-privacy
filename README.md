@@ -1,2 +1,2 @@
-# wedora-privacy
-Wedora Privacy Policy
+# Zawaj Islami-privacy
+Zawaj Islami Privacy Policy
